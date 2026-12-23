@@ -1,0 +1,9 @@
+
+CUENTAS DE EJEMPLO
+  admin@eval.cl / Admin123            (Admin: resumen, pedidos, despacho, inventario)
+  bodega@eval.cl / Bodega123          (Bodeguero: pedidos, inventario, productos)
+  reparto@eval.cl / Reparto123        (Repartidor: Mis entregas)
+  mesaverde@cliente.cl / Cliente123   (Cliente: tienda y portal)
+  cafe@cliente.cl, olivo@cliente.cl / Cliente123
+  SuperAdmin: loquesea@gmail.com / Admin123
+Todas las claves están guardadas con bcrypt. 
